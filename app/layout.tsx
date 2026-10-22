@@ -19,7 +19,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Jeff Chong | Developer",
-  description: "Jeff's personal website and blog — a digital garden for tech thoughts.",
+  description: "Jeff's personal website — a digital garden for tech thoughts.",
 };
 
 export default function RootLayout({

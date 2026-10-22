@@ -41,42 +41,9 @@ const COMMANDS: Record<string, { description: string; output: string[] }> = {
     output: [
       "嗨！我是 Jeff，一个热爱技术的开发者。",
       "",
-      "我喜欢探索新技术、构建有趣的项目，",
-      "并通过博客分享我的学习心得和思考。",
+      "我喜欢探索新技术、构建有趣的项目。",
       "",
       "这个网站是我的数字花园 🌱",
-    ],
-  },
-  skills: {
-    description: "技术栈",
-    output: [
-      "┌─────────────────────────────────────┐",
-      "│  Languages    │ TypeScript, Rust     │",
-      "│  Frontend     │ React, Next.js, Vue  │",
-      "│  Backend      │ Node.js, Go          │",
-      "│  Database     │ PostgreSQL, Redis    │",
-      "│  DevOps       │ Docker, K8s, CI/CD   │",
-      "└─────────────────────────────────────┘",
-    ],
-  },
-  blog: {
-    description: "最新文章",
-    output: [
-      "📝 2026-06-15  如何构建终端风格的个人网站",
-      "📝 2026-06-10  Next.js 16 新特性速览",
-      "📝 2026-06-01  用 Rust 重写我的 CLI 工具",
-      "",
-      "输入 'blog' 查看所有文章 →",
-    ],
-  },
-  contact: {
-    description: "联系方式",
-    output: [
-      "📧  email   → hi@jeffchong.dev",
-      "🐙  github  → github.com/jeffchong",
-      "💼  linkedin → linkedin.com/in/jeffchong",
-      "",
-      "欢迎随时联系我！",
     ],
   },
   help: {
@@ -85,9 +52,6 @@ const COMMANDS: Record<string, { description: string; output: string[] }> = {
       "可用命令：",
       "",
       "  about     - 关于我",
-      "  skills    - 技术栈",
-      "  blog      - 最新文章",
-      "  contact   - 联系方式",
       "  clear     - 清空终端",
       "  help      - 显示此帮助",
     ],
